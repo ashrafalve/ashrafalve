@@ -13,7 +13,7 @@
 <h3 align="center">
   <samp>
     Mobile App Developer • Web Developer <br />
-    Flutter | React Native | Django | FastAPI
+    Flutter | React Native | React | Django | FastAPI
   </samp>
 </h3>
 
