@@ -1,5 +1,5 @@
 <!-- Clean Developer Banner -->
-<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600&auto=format&fit=crop" width="100%" />
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1600&auto=format&fit=crop" width="100%" />
 
 <br>
 
@@ -12,7 +12,7 @@
 
 <h3 align="center">
   <samp>
-    Mobile App Developer • Backend Engineer <br />
+    Mobile App Developer • Web Developer <br />
     Flutter | React Native | Django | FastAPI
   </samp>
 </h3>
