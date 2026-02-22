@@ -39,7 +39,7 @@
 <h3 align="center"><samp>About Me</samp></h3>
 
 <p align="center">
-I build scalable mobile applications and backend systems using modern architecture principles.
+I build scalable mobile applications, Web applications and backend systems using modern architecture principles.
 Focused on Clean Architecture, structured API development, authentication systems, and production-ready deployment.
 </p>
 
